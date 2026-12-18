@@ -77,6 +77,15 @@ label{font-size:.85rem;font-weight:600;color:var(--brown)}
 input,select,textarea{width:100%;padding:12px 14px;border:1px solid #dcd6cd;border-radius:10px;font:inherit;font-size:.95rem;margin-top:4px}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--green);border-color:transparent}
 #formmsg{display:none;background:#eef8e5;color:#2f6b07;padding:12px;border-radius:10px}
+.terms{padding:60px 0;background:var(--cream)}
+.terms details{background:#fff;border:1px solid #e9efe0;border-radius:14px;margin-top:14px;overflow:hidden}
+.terms summary{cursor:pointer;padding:18px 22px;font-weight:600;color:var(--brown);list-style:none;display:flex;justify-content:space-between;gap:12px}
+.terms summary::-webkit-details-marker{display:none}
+.terms summary:after{content:"+";color:var(--green);font-size:1.4rem;line-height:1}
+.terms details[open] summary:after{content:"\2212"}
+.terms .tbody{padding:0 22px 22px;font-size:.92rem;color:#5b5147}
+.terms .tbody h4{color:var(--brown);margin:16px 0 4px}
+.terms .tbody p{margin:6px 0}
 footer{background:#1d1207;color:#cbbfae;padding:44px 0;font-size:.92rem}
 .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
 .foot img{height:70px;background:#fff;border-radius:12px;padding:6px 10px}
@@ -199,12 +208,78 @@ footer{background:#1d1207;color:#cbbfae;padding:44px 0;font-size:.92rem}
   </form>
  </div>
 </section>
+<section id="terms" class="terms">
+ <div class="wrap">
+  <div class="eyebrow">The Fine Print</div>
+  <h2>Contracts and Disclaimers</h2>
+  <details><summary>Lawn Service Agreement (Every Other Week and Once a Week Contracts)</summary><div class="tbody">
+<p>NexGen Property Management ("NexGen"), St. Petersburg, Florida, (727) 452-8715, info@nexgenstpete.com, and the customer below ("Customer") agree as follows.</p>
+<p><b>Customer name:</b> ______________________________<br><b>Service address:</b> ______________________________<br><b>Phone / Email:</b> ______________________________</p>
+<h4>1. Service plan (check one)</h4>
+<p>☐ <b>Every Other Week Contract: $100 per month.</b> One visit every other week.<br>☐ <b>Once a Week Contract: $200 per month.</b> One visit each week.</p>
+<p>Every visit includes mowing the front and back yard, edging along driveways, sidewalks and beds, string trimming around obstacles, and blowing clippings off hard surfaces.</p>
+<h4>2. Not included</h4>
+<p>Shrub and brush trimming, debris cleanup, mulch, hedges, fertilization, weed control, irrigation, pest control, tree work, and hauling away yard waste are not included. Debris cleanup and shrub trimming can be added at $30 per hour with Customer approval.</p>
+<h4>3. Term and start date</h4>
+<p>This agreement starts on ____ / ____ / ______ and runs month to month. Either party may cancel with 14 days' written notice (text or email is fine). No cancellation fee.</p>
+<h4>4. Payment</h4>
+<p>The monthly fee is due on the ____ day of each month, in advance. Accepted: cash, check, Zelle, Venmo, card. A payment more than 10 days late may pause service until paid, and a $15 late fee may apply. Prices may change with 30 days' written notice.</p>
+<h4>5. Scheduling, weather and skipped visits</h4>
+<p>NexGen sets a regular service day. Rain, storms or unsafe conditions may move a visit to the next available day. Visits missed because of weather are rescheduled, not refunded, unless NexGen cannot make them up within 7 days, in which case that visit is credited on the next bill. During slow-growth months, NexGen may skip a visit when the grass does not need cutting; skipped visits are credited.</p>
+<h4>6. Customer responsibilities</h4>
+<p>Customer will provide access to the yard (unlocked gates, pets secured inside), remove toys, hoses, furniture, pet waste and loose objects before service day, and mark or tell NexGen about hidden items such as sprinkler heads, low-voltage lights, invisible dog fences, cables and septic or utility covers.</p>
+<h4>7. Overgrown lawns</h4>
+<p>If the grass is far overgrown at the first visit or after a pause in service, the first cut may be charged as an overgrown lawn cut at $80.</p>
+<h4>8. Property damage</h4>
+<p>NexGen will use reasonable care. Customer must report any damage caused by NexGen within 48 hours, with photos. NexGen will repair or pay for damage it caused through its own negligence. NexGen is not responsible for damage to unmarked or hidden items listed in Section 6, items left in the yard, pre-existing damage, or normal wear such as thrown debris from grass that was not cleared by Customer.</p>
+<h4>9. Satisfaction</h4>
+<p>If Customer is unhappy with a visit, tell NexGen within 24 hours and NexGen will come back to fix it at no charge.</p>
+<h4>10. General</h4>
+<p>This is the whole agreement. Changes must be in writing. Florida law applies. If any part is found unenforceable, the rest stays in effect.</p>
+<p><b>Customer signature:</b> ______________________ <b>Date:</b> __________</p>
+<p><b>NexGen Property Management:</b> ______________________ <b>Date:</b> __________</p>
+</div></details>
+  <details><summary>Website Disclaimers and Terms</summary><div class="tbody">
+<p><b>Pricing.</b> Prices shown on this website are for standard residential yards in St. Petersburg and Tampa. Final prices may vary with lot size, terrain, access, and lawn condition, and are confirmed before work begins. NexGen Property Management may change prices at any time; prices in a signed agreement change only as that agreement allows.</p>
+<p><b>Quotes.</b> Submitting a quote request does not create a contract or guarantee service. Service begins only after NexGen confirms the job and, for contracts, a signed service agreement.</p>
+<p><b>Service area.</b> NexGen serves St. Petersburg and parts of Tampa. Service outside these areas is at NexGen's discretion.</p>
+<p><b>Images.</b> Pictures on this site are illustrations and may not show actual NexGen staff, equipment or customer properties.</p>
+<p><b>No warranty.</b> This website and its content are provided "as is." NexGen makes no promises that the site will be error-free or always available.</p>
+<p><b>Limitation of liability.</b> NexGen is not liable for any damages from use of this website. Liability for services is governed only by the customer's service agreement.</p>
+<p><b>Privacy.</b> Information sent through the quote form (name, phone, email, address) is used only to respond to your request and schedule service. NexGen does not sell or share your information with others, except as needed to deliver the email (our form is processed by FormSubmit).</p>
+<p><b>Contact.</b> NexGen Property Management, St. Petersburg, FL. (727) 452-8715. info@nexgenstpete.com.</p>
+</div></details>
+  <details><summary>On-Site Service Terms and Liability Release</summary><div class="tbody">
+<p><b>Customer name:</b> ______________________________<br><b>Service address:</b> ______________________________</p>
+<h4>1. Permission to enter</h4>
+<p>Customer gives NexGen Property Management ("NexGen") and its technicians permission to enter the yard areas of the property on scheduled service days to perform lawn services.</p>
+<h4>2. Safety during service</h4>
+<p>Mowers, trimmers and blowers can throw rocks and debris. While a technician is working, Customer will keep children, pets and guests indoors or well away from the work area. Customer will not approach a technician while equipment is running.</p>
+<h4>3. Hidden and loose items</h4>
+<p>Customer is responsible for removing loose items and for marking or disclosing hidden items, including sprinkler heads, irrigation lines, low-voltage lighting, invisible pet fences, cables, stakes, rocks, and utility or septic covers. NexGen is not responsible for damage to items that were not removed, marked, or disclosed.</p>
+<h4>4. Thrown debris</h4>
+<p>Customer understands that rocks or debris can be thrown during normal mowing and trimming. NexGen will take reasonable care, such as using discharge chutes and blowing debris away from windows and cars. NexGen is responsible only for damage caused by its own negligence and reported within 48 hours with photos.</p>
+<h4>5. Pets</h4>
+<p>Customer will keep pets secured and will clean up pet waste before service. If an unsecured or aggressive pet is in the yard, the technician may skip the visit and it will count as a completed visit.</p>
+<h4>6. Pre-existing conditions</h4>
+<p>NexGen is not responsible for pre-existing damage, bare spots, disease, pests, drought stress, or plant loss not caused by NexGen.</p>
+<h4>7. Hazards</h4>
+<p>Customer will tell NexGen about known hazards such as holes, wasp nests, fire ants, broken fencing, exposed wiring, or steep slopes. A technician may stop work at any time if conditions are unsafe.</p>
+<h4>8. Release</h4>
+<p>To the fullest extent allowed by Florida law, Customer releases NexGen from claims for property damage or injury to Customer, household members, guests or pets that arise from Customer's failure to follow Sections 2 through 7, except where caused by NexGen's gross negligence or intentional misconduct.</p>
+<h4>9. Photos</h4>
+<p>NexGen may take before and after photos of the yard (not people) for job records and, with Customer's OK below, for marketing.<br>☐ OK to use photos of my yard in NexGen marketing.</p>
+<p><b>Customer signature:</b> ______________________ <b>Date:</b> __________</p>
+<p><b>NexGen Property Management:</b> ______________________ <b>Date:</b> __________</p>
+</div></details>
+ </div>
+</section>
 </main>
 
 <footer>
  <div class="wrap foot">
   <img src="img/logo.png" alt="NexGen Property Management">
-  <nav><a href="#services">Services</a><a href="#plans">Plans</a><a href="#quote">Free Quote</a></nav>
+  <nav><a href="#services">Services</a><a href="#plans">Plans</a><a href="#quote">Free Quote</a><a href="#terms">Terms</a></nav>
   <div>&copy; <span id="yr"></span> NexGen Property Management</div>
  </div>
 </footer>
