@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NexGen Property Management | Lawn Care &amp; Landscaping</title>
+<meta name="description" content="NexGen Property Management: dependable lawn mowing, edging, trimming, fertilization and yard cleanup. Request a free quote.">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#52bc0b;--lime:#93c700;--brown:#603913;--dark:#2b1a09;--sky:#e8f4fb;--cream:#f7faf2;--text:#2e2a25}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--text);line-height:1.6;background:#fff}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #eee}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav img{height:58px;width:auto}
+.nav ul{display:flex;gap:28px;list-style:none;align-items:center}
+.nav a{text-decoration:none;font-weight:500;color:var(--brown)}
+.nav a:hover{color:var(--green)}
+.btn{display:inline-block;background:var(--green);color:#fff!important;padding:12px 24px;border-radius:40px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:600;transition:transform .15s,background .15s}
+.btn:hover{background:#45a108;transform:translateY(-2px)}
+.btn.alt{background:var(--brown)}
+.menu{display:none;background:none;border:0;font-size:28px;color:var(--brown);cursor:pointer}
+.hero{background:linear-gradient(180deg,var(--sky),#fff);padding:64px 0 0;text-align:center}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.15;color:var(--brown);font-weight:800}
+.hero h1 span{color:var(--green)}
+.hero p{max-width:640px;margin:18px auto 28px;font-size:1.1rem;color:#5b5147}
+.hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
+.hero img{width:100%;max-width:1400px;margin:0 auto}
+section{padding:84px 0}
+.eyebrow{color:var(--green);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem}
+h2{font-size:clamp(1.7rem,3.5vw,2.5rem);color:var(--brown);line-height:1.2;margin:6px 0 14px}
+.lead{max-width:680px;color:#655a4f}
+.center{text-align:center}.center .lead{margin:0 auto}
+.grid{display:grid;gap:24px;margin-top:44px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid #e9efe0;border-radius:18px;padding:30px;box-shadow:0 6px 24px rgba(96,57,19,.06);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(82,188,11,.15)}
+.card .ic{width:58px;height:58px;border-radius:14px;background:linear-gradient(135deg,var(--green),var(--lime));display:grid;place-items:center;margin-bottom:16px}
+.card .ic svg{width:30px;height:30px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{color:var(--brown);margin-bottom:8px;font-size:1.2rem}
+.card p{color:#6b6157;font-size:.96rem}
+.soft{background:var(--cream)}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.why ul{list-style:none;margin-top:22px}
+.why li{padding:12px 0 12px 40px;position:relative;border-bottom:1px dashed #dfe6d3}
+.why li:before{content:"";position:absolute;left:0;top:14px;width:26px;height:26px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/16px no-repeat}
+.why li b{color:var(--brown)}
+.logo-panel{background:#fff;border-radius:24px;padding:40px;box-shadow:0 10px 40px rgba(96,57,19,.1)}
+.steps{counter-reset:s}
+.step{position:relative;padding-top:64px}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:0;left:30px;width:48px;height:48px;border-radius:50%;background:var(--brown);color:#fff;font-weight:700;font-size:1.3rem;display:grid;place-items:center}
+.plans .card{text-align:center}
+.plans .card.feat{border:2px solid var(--green);position:relative}
+.plans .tag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--green);color:#fff;font-size:.75rem;font-weight:700;padding:4px 14px;border-radius:20px;letter-spacing:.05em}
+.plans .price{font-size:1.5rem;font-weight:800;color:var(--green);margin:10px 0}
+.plans ul{list-style:none;text-align:left;margin:16px 0 24px}
+.plans li{padding:7px 0;border-bottom:1px solid #f0f0ea;font-size:.94rem}
+.plans li:before{content:"✓ ";color:var(--green);font-weight:700}
+.banner{background:var(--sky)}
+.banner img{width:100%}
+.quote{background:linear-gradient(135deg,var(--brown),var(--dark));color:#fff}
+.quote h2{color:#fff}.quote .lead{color:#e6d9c8}
+.qgrid{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
+.contact p{margin:14px 0;display:flex;gap:12px;align-items:center}
+.contact svg{width:22px;height:22px;stroke:var(--lime);fill:none;stroke-width:2;flex:none}
+form{background:#fff;color:var(--text);border-radius:20px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .full{grid-column:1/-1}
+label{font-size:.85rem;font-weight:600;color:var(--brown)}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid #dcd6cd;border-radius:10px;font:inherit;font-size:.95rem;margin-top:4px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--green);border-color:transparent}
+#formmsg{display:none;background:#eef8e5;color:#2f6b07;padding:12px;border-radius:10px}
+footer{background:#1d1207;color:#cbbfae;padding:44px 0;font-size:.92rem}
+.foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
+.foot img{height:70px;background:#fff;border-radius:12px;padding:6px 10px}
+.foot nav a{margin-left:18px;text-decoration:none}.foot nav a:hover{color:var(--lime)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.g3{grid-template-columns:1fr 1fr}.why,.qgrid{grid-template-columns:1fr}}
+@media(max-width:700px){
+ .menu{display:block}
+ .nav ul{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;padding:20px;gap:16px;border-bottom:1px solid #eee}
+ .nav ul.open{display:flex}
+ .g3,form{grid-template-columns:1fr}
+ section{padding:60px 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a href="#top"><img src="img/logo.png" alt="NexGen Property Management logo"></a>
+  <button class="menu" aria-label="Menu" onclick="document.querySelector('.nav ul').classList.toggle('open')">☰</button>
+  <ul>
+   <li><a href="#services">Services</a></li>
+   <li><a href="#why">Why NexGen</a></li>
+   <li><a href="#plans">Plans</a></li>
+   <li><a href="#quote" class="btn">Free Quote</a></li>
+  </ul>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding-bottom:0">
+ <div class="wrap">
+  <div class="eyebrow">Lawn Care &amp; Property Maintenance</div>
+  <h1>Grow Something <span>Beautiful</span><br>Right Outside Your Door</h1>
+  <p>NexGen Property Management keeps your lawn green, your edges sharp and your property looking its best, week after week, so you never have to think about it.</p>
+  <div class="cta"><a href="#quote" class="btn">Get a Free Quote</a><a href="#services" class="btn alt">See Our Services</a></div>
+ </div>
+ <img src="img/hero.jpg" alt="NexGen crew mowing and trimming a green lawn">
+</section>
+
+<section id="services">
+ <div class="wrap center">
+  <div class="eyebrow">What We Do</div>
+  <h2>Full-Service Lawn Care</h2>
+  <p class="lead">One dependable crew for everything your yard needs, from the weekly cut to the seasonal cleanup.</p>
+  <div class="grid g3" style="text-align:left">
+   <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20v-4m4 4v-6m4 6v-5m4 5v-7m2 7v-3"/></svg></div><h3>Mowing</h3><p>Clean, even cuts on a schedule that fits your grass and the season.</p></div>
+   <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20L20 4M14 4h6v6"/></svg></div><h3>Edging &amp; Trimming</h3><p>Crisp lines along driveways, sidewalks and beds for a finished look.</p></div>
+   <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 22V12M12 12C12 7 8 4 4 4c0 5 3 8 8 8zm0 0c0-5 4-8 8-8 0 5-3 8-8 8z"/></svg></div><h3>Fertilization &amp; Weed Control</h3><p>Feed the lawn and keep weeds out so it stays thick and green.</p></div>
+   <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M12 15v7M9 22h6"/></svg></div><h3>Hedge &amp; Shrub Care</h3><p>Shaping and pruning that keeps shrubs healthy and tidy.</p></div>
+   <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 18c3-4 6-4 9 0s6 4 9 0M3 12c3-4 6-4 9 0s6 4 9 0"/></svg></div><h3>Mulch &amp; Beds</h3><p>Fresh mulch, weeded beds and clean borders that make the whole yard pop.</p></div>
+   <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></div><h3>Yard Cleanup</h3><p>Leaves, limbs and debris hauled away. Great for move-ins, move-outs and rentals.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="why" class="soft">
+ <div class="wrap why">
+  <div class="reveal">
+   <div class="eyebrow">Why NexGen</div>
+   <h2>Rooted in Reliability</h2>
+   <p class="lead">Like the tree in our logo, we build on strong roots: showing up on time, doing the job right and treating your property like our own.</p>
+   <ul>
+    <li><b>On schedule, every time.</b> Same day, same crew, no chasing anyone down.</li>
+    <li><b>Upfront pricing.</b> A clear quote before any work starts.</li>
+    <li><b>Homes, rentals and businesses.</b> One partner for every property you own or manage.</li>
+    <li><b>Easy to reach.</b> Questions get a quick answer from a real person.</li>
+   </ul>
+  </div>
+  <div class="logo-panel reveal"><img src="img/logo.svg" alt="NexGen Property Management tree logo"></div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap center">
+  <div class="eyebrow">How It Works</div>
+  <h2>Great Lawn in Three Steps</h2>
+  <div class="grid g3 steps" style="text-align:left">
+   <div class="card step reveal"><h3>Request a Quote</h3><p>Tell us about your property and what you need using the form below.</p></div>
+   <div class="card step reveal"><h3>Pick Your Plan</h3><p>We walk the property and give you a clear price and schedule.</p></div>
+   <div class="card step reveal"><h3>Enjoy Your Yard</h3><p>We handle the work on schedule. You enjoy the curb appeal.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="plans" class="soft plans">
+ <div class="wrap center">
+  <div class="eyebrow">Service Plans</div>
+  <h2>Plans for Every Property</h2>
+  <p class="lead">Every yard is different, so every plan is priced to your property.</p>
+  <div class="grid g3">
+   <div class="card reveal"><h3>Basic</h3><div class="price">Custom Quote</div><ul><li>Mowing</li><li>Edging</li><li>Blow-off of walks and drives</li></ul><a href="#quote" class="btn alt">Get Quote</a></div>
+   <div class="card feat reveal"><span class="tag">MOST POPULAR</span><h3>Complete</h3><div class="price">Custom Quote</div><ul><li>Everything in Basic</li><li>Hedge and shrub trimming</li><li>Bed weeding</li><li>Fertilization and weed control</li></ul><a href="#quote" class="btn">Get Quote</a></div>
+   <div class="card reveal"><h3>Property Manager</h3><div class="price">Custom Quote</div><ul><li>Multiple properties</li><li>Turnover and move-out cleanups</li><li>Mulch and seasonal refresh</li><li>One monthly invoice</li></ul><a href="#quote" class="btn alt">Get Quote</a></div>
+  </div>
+ </div>
+</section>
+
+<div class="banner"><img src="img/banner-wide.jpg" alt="NexGen Property Management lawn crew at work"></div>
+
+<section id="quote" class="quote">
+ <div class="wrap qgrid">
+  <div class="contact">
+   <div class="eyebrow" style="color:var(--lime)">Free Quote</div>
+   <h2>Let's Get Your Lawn Looking Its Best</h2>
+   <p class="lead">Send us a few details and we'll get back to you with a free, no-pressure quote.</p>
+   <p><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2A19.8 19.8 0 012 4.2 2 2 0 014 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg><span id="phone">Phone coming soon</span></p>
+   <p><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><span id="email">Email coming soon</span></p>
+   <p><svg viewBox="0 0 24 24"><path d="M12 22s8-6 8-12a8 8 0 00-16 0c0 6 8 12 8 12z"/><circle cx="12" cy="10" r="3"/></svg><span>Serving the Tampa Bay area</span></p>
+  </div>
+  <form id="qform" onsubmit="return sendQuote(event)">
+   <div><label>Name<input name="name" required></label></div>
+   <div><label>Phone<input name="phone" type="tel" required></label></div>
+   <div class="full"><label>Email<input name="email" type="email"></label></div>
+   <div class="full"><label>Property Address<input name="address" required></label></div>
+   <div class="full"><label>Service Needed<select name="service"><option>Basic plan</option><option>Complete plan</option><option>Property Manager plan</option><option>One-time cleanup</option><option>Not sure yet</option></select></label></div>
+   <div class="full"><label>Anything else?<textarea name="message" rows="4"></textarea></label></div>
+   <div class="full"><button class="btn" type="submit" style="width:100%">Request My Free Quote</button></div>
+   <div class="full" id="formmsg"></div>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap foot">
+  <img src="img/logo.png" alt="NexGen Property Management">
+  <nav><a href="#services">Services</a><a href="#plans">Plans</a><a href="#quote">Free Quote</a></nav>
+  <div>&copy; <span id="yr"></span> NexGen Property Management</div>
+ </div>
+</footer>
+
+<script>
+// Set these when ready. QUOTE_EMAIL turns on the quote form (via FormSubmit).
+const PHONE = "", EMAIL = "", QUOTE_EMAIL = "";
+if(PHONE) document.getElementById('phone').innerHTML='<a href="tel:'+PHONE.replace(/\D/g,'')+'">'+PHONE+'</a>';
+if(EMAIL) document.getElementById('email').innerHTML='<a href="mailto:'+EMAIL+'">'+EMAIL+'</a>';
+document.getElementById('yr').textContent=new Date().getFullYear();
+function sendQuote(e){
+ e.preventDefault();const m=document.getElementById('formmsg');m.style.display='block';
+ if(!QUOTE_EMAIL){m.textContent='Thanks! Online quotes are opening soon. Please check back shortly.';return false}
+ fetch('https://formsubmit.co/ajax/'+QUOTE_EMAIL,{method:'POST',headers:{Accept:'application/json'},body:new FormData(e.target)})
+  .then(r=>r.ok?(m.textContent='Thanks! We got your request and will be in touch soon.',e.target.reset()):Promise.reject())
+  .catch(()=>m.textContent='Something went wrong. Please call or email us instead.');
+ return false;
+}
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('.nav ul a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.nav ul').classList.remove('open')));
+</script>
+</body>
+</html>
