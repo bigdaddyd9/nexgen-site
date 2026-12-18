@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NexGen Property Management | Lawn Care &amp; Landscaping</title>
 <meta name="claude:search" content="Website for NexGen Property Management, a lawn care company. Visitors browse lawn services, compare service plans and request a free quote. Bright green and brown tree logo with cartoon lawn crew illustrations.">
-<meta name="description" content="NexGen Property Management: dependable lawn mowing, edging, trimming, fertilization and yard cleanup. Serving St. Petersburg and Tampa. Request a free quote.">
+<meta name="description" content="NexGen Property Management: dependable lawn mowing, edging, trimming and yard cleanup. Serving St. Petersburg and Tampa. Request a free quote.">
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -39,7 +39,7 @@ h2{font-size:clamp(1.7rem,3.5vw,2.5rem);color:var(--brown);line-height:1.2;margi
 .lead{max-width:680px;color:#655a4f}
 .center{text-align:center}.center .lead{margin:0 auto}
 .grid{display:grid;gap:24px;margin-top:44px}
-.g3{grid-template-columns:repeat(3,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
 .card{background:#fff;border:1px solid #e9efe0;border-radius:18px;padding:30px;box-shadow:0 6px 24px rgba(96,57,19,.06);transition:transform .2s,box-shadow .2s}
 .card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(82,188,11,.15)}
 .card .ic{width:58px;height:58px;border-radius:14px;background:linear-gradient(135deg,var(--green),var(--lime));display:grid;place-items:center;margin-bottom:16px}
@@ -84,6 +84,7 @@ footer{background:#1d1207;color:#cbbfae;padding:44px 0;font-size:.92rem}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
 @media(max-width:900px){.g3{grid-template-columns:1fr 1fr}.why,.qgrid{grid-template-columns:1fr}}
 @media(max-width:700px){
+ .g2{grid-template-columns:1fr}
  .menu{display:block}
  .nav ul{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;padding:20px;gap:16px;border-bottom:1px solid #eee}
  .nav ul.open{display:flex}
@@ -123,10 +124,8 @@ footer{background:#1d1207;color:#cbbfae;padding:44px 0;font-size:.92rem}
   <div class="eyebrow">What We Do</div>
   <h2>Full-Service Lawn Care</h2>
   <p class="lead">One dependable crew for everything your yard needs, from the weekly cut to the seasonal cleanup.</p>
-  <div class="grid g3" style="text-align:left">
-   <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20v-4m4 4v-6m4 6v-5m4 5v-7m2 7v-3"/></svg></div><h3>Mowing</h3><p>Clean, even cuts on a schedule that fits your grass and the season.</p></div>
-   <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20L20 4M14 4h6v6"/></svg></div><h3>Edging &amp; Trimming</h3><p>Crisp lines along driveways, sidewalks and beds for a finished look.</p></div>
-   <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 22V12M12 12C12 7 8 4 4 4c0 5 3 8 8 8zm0 0c0-5 4-8 8-8 0 5-3 8-8 8z"/></svg></div><h3>Fertilization &amp; Weed Control</h3><p>Feed the lawn and keep weeds out so it stays thick and green.</p></div>
+  <div class="grid g2" style="text-align:left">
+   <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20v-4m4 4v-6m4 6v-5m4 5v-7m2 7v-3"/></svg></div><h3>Mowing, Edging &amp; Trimming</h3><p>Every mow includes edging, trimming and blowing off your walks and driveway, on a schedule that fits your grass and the season.</p></div>
    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M12 15v7M9 22h6"/></svg></div><h3>Hedge &amp; Shrub Care</h3><p>Shaping and pruning that keeps shrubs healthy and tidy.</p></div>
    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 18c3-4 6-4 9 0s6 4 9 0M3 12c3-4 6-4 9 0s6 4 9 0"/></svg></div><h3>Mulch &amp; Beds</h3><p>Fresh mulch, weeded beds and clean borders that make the whole yard pop.</p></div>
    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></div><h3>Yard Cleanup</h3><p>Leaves, limbs and debris hauled away. Great for move-ins, move-outs and rentals.</p></div>
@@ -173,7 +172,7 @@ footer{background:#1d1207;color:#cbbfae;padding:44px 0;font-size:.92rem}
    <div class="card feat reveal"><span class="tag">MOST POPULAR</span><h3>Once a Week</h3><div class="price">$200/mo</div><ul><li>Full yard, front and back</li><li>Mow, edge, trim and blow</li><li>Service contract</li></ul><a href="#quote" class="btn">Get Started</a></div>
    <div class="card reveal"><h3>One-Time Service</h3><div class="price">From $40</div><ul><li>Front yard cut only: $40</li><li>Overgrown yard cleanup: from $75</li></ul><a href="#quote" class="btn alt">Book Now</a></div>
   </div>
-  <p class="lead" style="margin-top:28px">Hedges, mulch, fertilization, debris cleanup, brush and shrub trimming and large or commercial properties are quoted separately.</p>
+  <p class="lead" style="margin-top:28px">Hedges, mulch, debris cleanup, brush and shrub trimming and large or commercial properties are quoted separately.</p>
  </div>
 </section>
 
