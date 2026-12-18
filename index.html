@@ -66,6 +66,12 @@ h2{font-size:clamp(1.7rem,3.5vw,2.5rem);color:var(--brown);line-height:1.2;margi
 .steps{counter-reset:s}
 .step{position:relative;padding-top:64px}
 .step:before{counter-increment:s;content:counter(s);position:absolute;top:0;left:30px;width:48px;height:48px;border-radius:50%;background:var(--brown);color:#fff;font-weight:700;font-size:1.3rem;display:grid;place-items:center}
+.how{display:grid;grid-template-columns:5fr 6fr;gap:36px;align-items:center;margin-top:44px;text-align:left}
+.how>img{border-radius:20px;box-shadow:0 10px 30px rgba(96,57,19,.15)}
+.hsteps{display:grid;gap:18px}
+.hsteps .step{padding:22px 24px 22px 88px}
+.hsteps .step:before{top:50%;left:22px;transform:translateY(-50%)}
+@media(max-width:900px){.how{grid-template-columns:1fr}}
 .plans .card{text-align:center;display:flex;flex-direction:column}
 .plans .card .btn{margin-top:auto;align-self:center}
 .plans .card.feat{border:2px solid var(--green);position:relative}
@@ -138,7 +144,6 @@ footer{background:#1d1207;color:#cbbfae;padding:44px 0;font-size:.92rem}
   <div class="cta"><a href="#quote" class="btn">Get a Free Quote</a><a href="#services" class="btn alt">See Our Services</a></div>
  </div>
  </div>
- <img src="img/hero.jpg" alt="NexGen crew member mowing the front yard of a Florida home">
 </section>
 
 <section id="services">
@@ -176,10 +181,13 @@ footer{background:#1d1207;color:#cbbfae;padding:44px 0;font-size:.92rem}
  <div class="wrap center">
   <div class="eyebrow">How It Works</div>
   <h2>Great Lawn in Three Steps</h2>
-  <div class="grid g3 steps" style="text-align:left">
-   <div class="card step reveal"><h3>Request a Quote</h3><p>Tell us about your property and what you need using the form below.</p></div>
-   <div class="card step reveal"><h3>Pick Your Plan</h3><p>We walk the property and give you a clear price and schedule.</p></div>
-   <div class="card step reveal"><h3>Enjoy Your Yard</h3><p>We handle the work on schedule. You enjoy the curb appeal.</p></div>
+  <div class="how">
+   <img class="reveal" src="img/hero.jpg" alt="NexGen crew member mowing the front yard of a Florida home">
+  <div class="steps hsteps">
+    <div class="card step reveal"><h3>Request a Quote</h3><p>Tell us about your property and what you need using the form below.</p></div>
+    <div class="card step reveal"><h3>Pick Your Plan</h3><p>We walk the property and give you a clear price and schedule.</p></div>
+    <div class="card step reveal"><h3>Enjoy Your Yard</h3><p>We handle the work on schedule. You enjoy the curb appeal.</p></div>
+   </div>
   </div>
  </div>
 </section>
