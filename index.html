@@ -33,6 +33,14 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdro
 .hero p{max-width:640px;margin:18px auto 28px;font-size:1.1rem;color:#5b5147}
 .hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
 .hero img{width:100%;max-width:1400px;margin:0 auto}
+.hv{position:relative;overflow:hidden;padding:110px 0 90px;margin-bottom:0}
+.hv video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hv:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,18,7,.55),rgba(29,18,7,.65));z-index:1}
+.hv .wrap{position:relative;z-index:2}
+.hv h1,.hv p{color:#fff}.hv h1 span{color:var(--lime)}.hv .eyebrow{color:var(--lime)}
+.hv .cta{margin-bottom:0}
+.hero>img{margin-top:0}
+@media(prefers-reduced-motion:reduce){.hv video{display:none}.hv{background:url(img/hero-mow.jpg) center/cover}}
 section{padding:84px 0}
 .eyebrow{color:var(--green);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem}
 h2{font-size:clamp(1.7rem,3.5vw,2.5rem);color:var(--brown);line-height:1.2;margin:6px 0 14px}
@@ -120,12 +128,15 @@ footer{background:#1d1207;color:#cbbfae;padding:44px 0;font-size:.92rem}
 </header>
 
 <main id="top">
-<section class="hero" style="padding-bottom:0">
- <div class="wrap">
+<section class="hero" style="padding:0">
+ <div class="hv">
+  <video autoplay muted loop playsinline poster="img/hero-mow.jpg" aria-hidden="true"><source src="img/hero-mow.mp4" type="video/mp4"></video>
+  <div class="wrap">
   <div class="eyebrow">Lawn Care &amp; Property Maintenance</div>
   <h1>Grow Something <span>Beautiful</span><br>Right Outside Your Door</h1>
   <p>NexGen Property Management keeps your yard freshly cut, your edges sharp and your property looking clean, week after week, so you never have to think about it.</p>
   <div class="cta"><a href="#quote" class="btn">Get a Free Quote</a><a href="#services" class="btn alt">See Our Services</a></div>
+ </div>
  </div>
  <img src="img/hero.jpg" alt="NexGen crew member mowing the front yard of a Florida home">
 </section>
