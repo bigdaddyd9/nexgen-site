@@ -46,6 +46,8 @@ h2{font-size:clamp(1.7rem,3.5vw,2.5rem);color:var(--brown);line-height:1.2;margi
 .card .ic svg{width:30px;height:30px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .card h3{color:var(--brown);margin-bottom:8px;font-size:1.2rem}
 .card p{color:#6b6157;font-size:.96rem}
+.svc .peek{max-height:0;opacity:0;width:100%;object-fit:cover;border-radius:12px;margin-top:0;transition:max-height .45s ease,opacity .35s,margin-top .35s}
+.svc .card:hover .peek,.svc .card:focus .peek,.svc .card:focus-within .peek{max-height:260px;height:260px;opacity:1;margin-top:16px}
 .soft{background:var(--cream)}
 .why{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .why ul{list-style:none;margin-top:22px}
@@ -133,11 +135,11 @@ footer{background:#1d1207;color:#cbbfae;padding:44px 0;font-size:.92rem}
   <div class="eyebrow">What We Do</div>
   <h2>Full-Service Lawn Care</h2>
   <p class="lead">One dependable crew for everything your yard needs, from the weekly cut to the seasonal cleanup.</p>
-  <div class="grid g2" style="text-align:left">
-   <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20v-4m4 4v-6m4 6v-5m4 5v-7m2 7v-3"/></svg></div><h3>Mowing, Edging &amp; Trimming</h3><p>Every mow includes edging, trimming and blowing off your walks and driveway, on a schedule that fits your grass and the season.</p></div>
-   <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M12 15v7M9 22h6"/></svg></div><h3>Hedge &amp; Shrub Care</h3><p>Shaping and pruning that keeps shrubs healthy and tidy.</p></div>
-   <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 18c3-4 6-4 9 0s6 4 9 0M3 12c3-4 6-4 9 0s6 4 9 0"/></svg></div><h3>Mulch &amp; Beds</h3><p>Fresh mulch, weeded beds and clean borders that make the whole yard pop.</p></div>
-   <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></div><h3>Yard Cleanup</h3><p>Leaves, limbs and debris hauled away. Great for move-ins, move-outs and rentals.</p></div>
+  <div class="grid g2 svc" style="text-align:left;align-items:start">
+   <div class="card reveal" tabindex="0"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20v-4m4 4v-6m4 6v-5m4 5v-7m2 7v-3"/></svg></div><h3>Mowing, Edging &amp; Trimming</h3><p>Every mow includes edging, trimming and blowing off your walks and driveway, on a schedule that fits your grass and the season.</p><img class="peek" loading="lazy" src="https://images.pexels.com/photos/11400235/pexels-photo-11400235.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Close-up of a string trimmer cutting grass"></div>
+   <div class="card reveal" tabindex="0"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M12 15v7M9 22h6"/></svg></div><h3>Hedge &amp; Shrub Care</h3><p>Shaping and pruning that keeps shrubs healthy and tidy.</p><img class="peek" loading="lazy" src="https://images.pexels.com/photos/5027619/pexels-photo-5027619.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Close-up of shears trimming a shrub"></div>
+   <div class="card reveal" tabindex="0"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 18c3-4 6-4 9 0s6 4 9 0M3 12c3-4 6-4 9 0s6 4 9 0"/></svg></div><h3>Mulch &amp; Beds</h3><p>Fresh mulch, weeded beds and clean borders that make the whole yard pop.</p><img class="peek" loading="lazy" src="https://images.pexels.com/photos/11573798/pexels-photo-11573798.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Close-up of hands working mulch into a garden bed"></div>
+   <div class="card reveal" tabindex="0"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></div><h3>Yard Cleanup</h3><p>Leaves, limbs and debris hauled away. Great for move-ins, move-outs and rentals.</p><img class="peek" loading="lazy" src="https://images.pexels.com/photos/17577525/pexels-photo-17577525.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Yard waste bin filled with branches and leaves"></div>
   </div>
  </div>
 </section>
