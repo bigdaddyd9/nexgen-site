@@ -57,6 +57,11 @@ h2{font-size:clamp(1.7rem,3.5vw,2.5rem);color:var(--brown);line-height:1.2;margi
 .svc .peek{max-height:0;opacity:0;width:100%;object-fit:cover;border-radius:12px;margin-top:0;transition:max-height .45s ease,opacity .35s,margin-top .35s}
 .svc .card:hover .peek,.svc .card:focus .peek,.svc .card:focus-within .peek{max-height:260px;height:260px;opacity:1;margin-top:16px}
 .soft{background:var(--cream)}
+.deep{background:linear-gradient(135deg,#1f5212,#123509);color:#e8f2dc}
+.deep h2{color:#fff}.deep .eyebrow{color:var(--lime)}.deep .lead{color:#cfe3bf}
+.deep .why li{border-bottom-color:rgba(255,255,255,.15)}.deep .why li b{color:#fff}
+.mint{background:#e6f4d7}
+
 .why{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .why ul{list-style:none;margin-top:22px}
 .why li{padding:12px 0 12px 40px;position:relative;border-bottom:1px dashed #dfe6d3}
@@ -82,7 +87,7 @@ h2{font-size:clamp(1.7rem,3.5vw,2.5rem);color:var(--brown);line-height:1.2;margi
 .plans li:before{content:"✓ ";color:var(--green);font-weight:700}
 .banner{background:var(--sky)}
 .banner img{width:100%}
-.quote{background:linear-gradient(135deg,var(--brown),var(--dark));color:#fff}
+.quote{background:linear-gradient(135deg,#2f6b1a,#163f0c);color:#fff}
 .quote h2{color:#fff}.quote .lead{color:#e6d9c8}
 .qgrid{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
 .contact p{margin:14px 0;display:flex;gap:12px;align-items:center}
@@ -93,7 +98,7 @@ label{font-size:.85rem;font-weight:600;color:var(--brown)}
 input,select,textarea{width:100%;padding:12px 14px;border:1px solid #dcd6cd;border-radius:10px;font:inherit;font-size:.95rem;margin-top:4px}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--green);border-color:transparent}
 #formmsg{display:none;background:#eef8e5;color:#2f6b07;padding:12px;border-radius:10px}
-.terms{padding:60px 0;background:var(--cream)}
+.terms{padding:60px 0;background:#f4efe6}
 .terms details{background:#fff;border:1px solid #e9efe0;border-radius:14px;margin-top:14px;overflow:hidden}
 .terms summary{cursor:pointer;padding:18px 22px;font-weight:600;color:var(--brown);list-style:none;display:flex;justify-content:space-between;gap:12px}
 .terms summary::-webkit-details-marker{display:none}
@@ -160,7 +165,7 @@ footer{background:#1d1207;color:#cbbfae;padding:44px 0;font-size:.92rem}
  </div>
 </section>
 
-<section id="why" class="soft">
+<section id="why" class="deep">
  <div class="wrap why">
   <div class="reveal">
    <div class="eyebrow">Why NexGen</div>
@@ -192,7 +197,7 @@ footer{background:#1d1207;color:#cbbfae;padding:44px 0;font-size:.92rem}
  </div>
 </section>
 
-<section id="plans" class="soft plans">
+<section id="plans" class="mint plans">
  <div class="wrap center">
   <div class="eyebrow">Service Plans</div>
   <h2>Plans and Pricing</h2>
